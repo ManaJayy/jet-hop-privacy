@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Jet Hop</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #0f172a;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --gold: #facc15;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 32px 28px;
+    }
+    h1 {
+      font-size: 28px;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 18px;
+      color: var(--accent);
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 22px;
+      margin-bottom: 12px;
+    }
+    a { color: var(--accent); }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy – Jet Hop</h1>
+    <p class="subtitle">
+      Package: <code>com.jethop.game</code> &nbsp;|&nbsp; Last updated: December 21, 2026
+    </p>
+
+    <p>
+      This Privacy Policy explains how <strong>Jet Hop</strong> ("we", "our", or "the Game") collects, uses,
+      and protects your information when you play Jet Hop on Android.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <ul>
+      <li>
+        <strong>Guest Mode (Anonymous Account):</strong> When you launch Jet Hop, Firebase Authentication
+        automatically creates an anonymous user ID (UID) so your game progress can be backed up securely without
+        requiring personal information.
+      </li>
+      <li>
+        <strong>Optional Google Sign-In:</strong> If you choose to sign in with Google in Settings, we receive
+        your basic Google profile information (display name, email address, and Firebase UID) solely to link your
+        account and sync your progress across devices.
+      </li>
+      <li>
+        <strong>Game Progress &amp; Leaderboard Data:</strong> We store your high score, best distance, coin
+        balance, unlocked character skins, power-up levels, and audio/vibration preferences in Google Cloud
+        Firestore.
+      </li>
+    </ul>
+
+    <h2>2. Public Worldwide Leaderboard</h2>
+    <p>
+      If you achieve a score above zero, only non-sensitive ranking information — your public display name
+      (or a generated guest tag such as <code>Guest-XXXX</code>), high score, and best distance — is shown on
+      the in-game Worldwide Leaderboard. <strong>Your email address and private save data are never displayed
+      publicly or shared with other players.</strong>
+    </p>
+
+    <h2>3. How We Use Information</h2>
+    <ul>
+      <li>Save and restore your game progress, skins, and upgrades across sessions and devices.</li>
+      <li>Display accurate worldwide rankings on the in-game leaderboard.</li>
+      <li>Prevent cheating, tampering, and abuse of our game services.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Ads</h2>
+    <p>
+      Jet Hop does <strong>not</strong> display third-party advertisements and does <strong>not</strong> sell,
+      rent, or trade your personal data. We rely exclusively on trusted Google Firebase services for
+      authentication and cloud storage:
+    </p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
+    </ul>
+
+    <h2>5. Data Security</h2>
+    <p>
+      All data transmitted between Jet Hop and Firebase is encrypted in transit using HTTPS/TLS. Server-side
+      Firestore Security Rules ensure that only you can read or modify your private profile document.
+    </p>
+
+    <h2>6. Account &amp; Data Deletion</h2>
+    <p>
+      You can sign out of Google Sign-In at any time in the in-game <strong>Settings</strong> menu, and you can
+      clear local save data via Android App Settings. To request permanent deletion of your Firebase account and
+      associated cloud save/leaderboard records, please contact us at the email address below with your Google
+      account email or in-game display name. We will process deletion requests within 7 business days.
+    </p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Jet Hop is intended for a general audience aged 13 and older and does not knowingly collect personal
+      information from children under 13. If you believe a child under 13 has provided personal information,
+      please contact us and we will promptly delete it.
+    </p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any changes will be posted on this page with an
+      updated "Last updated" date.
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy or wish to request data deletion, please open an issue or
+      contact the developer via the project repository:
+      <a href="https://github.com/ManaJayy/game" target="_blank" rel="noopener noreferrer">github.com/ManaJayy/game</a>.
+    </p>
+
+    <div class="footer">
+      &copy; 2026 Jet Hop. All rights reserved.
+    </div>
+  </main>
+</body>
+</html>
